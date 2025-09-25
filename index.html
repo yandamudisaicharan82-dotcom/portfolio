@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Final Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <nav>
+      <h1 class="logo">MyPortfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h2>Hi, I'm <span>Developer</span></h2>
+    <p>Building responsive and optimized web apps with HTML, CSS, and JavaScript</p>
+    <button onclick="scrollToSection('projects')">See My Work</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer skilled in front-end technologies. My focus is on creating fast, responsive, and cross-browser compatible applications.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="card">
+        <h3>E-commerce Website</h3>
+        <p>Built with HTML, CSS, and JS with optimized loading and dynamic features.</p>
+      </div>
+      <div class="card">
+        <h3>Blog Application</h3>
+        <p>Responsive blog with lazy-loaded images for better performance.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio</h3>
+        <p>Personal portfolio optimized for cross-browser compatibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formStatus"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyPortfolio | Built with ❤ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
